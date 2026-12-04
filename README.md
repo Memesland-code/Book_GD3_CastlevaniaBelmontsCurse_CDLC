@@ -1,6 +1,7 @@
 This project is a programming and level design study inspired by **Castlevania: Belmont's Curse** (Konami), created as our 3rd-year final exam at **GameSup** over a duration of **3 weeks (15 days)**.
 
 **Made in duo by:**
+<br>
 [ARMANT Lylian](https://www.linkedin.com/in/lylian-armant-8b217926a/): Level Designer
 <br>
 [CHAPON Kylian](https://www.linkedin.com/in/kylian-chapon-903924251/): Technical Designer & Programmer
