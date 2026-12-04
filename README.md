@@ -8,4 +8,5 @@ This project is a programming and level design study inspired by **Castlevania: 
 
 <br>
 ---
+<br>
 *Disclaimer: This is a non-commercial, fan-made student prototype built strictly for educational and portfolio purposes. Castlevania and all related trademarks are the property of Konami Digital Entertainment. This project is not affiliated with, endorsed by, or connected to Konami.*
