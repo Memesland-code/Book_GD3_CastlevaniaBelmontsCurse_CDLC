@@ -192,7 +192,7 @@ public class CameraLookaheadPlayerSystem : MonoBehaviour
 	private void OnDrawGizmosSelected()
 	{
 		PlayerController pc = player != null ? player : GetComponent<PlayerController>();
-		if (pc == null || !pc.IsGizmoEnabled(PlayerDebugGizmos.GridInteraction)) return;
+		if (pc == null || !pc.IsGizmoEnabled(PlayerDebugGizmos.CameraLookAhead)) return;
 		
 		Vector3 center = transform.position + Vector3.up;
 		Vector3 lookTarget = center + new Vector3(currentLookahead.x, currentLookahead.y, 0f);

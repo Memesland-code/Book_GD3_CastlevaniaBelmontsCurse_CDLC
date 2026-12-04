@@ -18,6 +18,7 @@ public enum PlayerDebugGizmos
 	LightHalo			= 1 << 7,
 	SafePositionTracker	= 1 << 8,
 	GroundDetector		= 1 << 9,
+	CameraLookAhead		= 1 << 10,
 	All					= ~0
 }
 
